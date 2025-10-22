@@ -33,4 +33,4 @@ O frontend abrirá em:
 
 http://localhost:3000
 
-Caso esteja em outra porta: vá em leadmanager-frontend/src/App.js e mudar baseURL para a devida porta.
+Caso o back-end esteja em outra porta: vá em leadmanager-frontend/src/App.js e mudar baseURL para a devida porta.
